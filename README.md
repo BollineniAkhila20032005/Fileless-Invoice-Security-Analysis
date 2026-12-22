@@ -1,3 +1,4 @@
+
 # Fileless Invoice — Security Event Analysis and Attack Detection
 
 ## 📌 Project Overview
@@ -207,3 +208,16 @@ Access the deployed application here:
 - HTML and CSS
 - Git and GitHub
 - Render
+- ## Project Contributors
+
+**Developed by:**
+1. Gavini Vijaya Kumari
+2. Bollineni Akhila
+
+Both contributors collaborated on this project.
+
+## Technologies Used
+Python, Flask, and other project-related technologies.
+
+## Project Description
+This project focuses on developing a practical solution using the technologies and concepts implemented in the project.
